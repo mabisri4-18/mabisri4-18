@@ -8,7 +8,7 @@
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">SANJAYKUMAR-05&#39;s GitHub Stats, Rank: C</title>
+        <title id="titleId">SANJAYKUMAR-05&#39;s GitHub Stats, Rank: C+</title>
         <desc id="descId">Total Stars Earned: 0, Total Commits  (last year) : 204, Total PRs: 3, Total Issues: 0, Contributed to (last year): 1</desc>
         <style>
           .header {
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 228.76894510582997;
+        stroke-dashoffset: 215.2297989788286;
       }
     }
   
